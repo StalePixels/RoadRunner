@@ -1,0 +1,9 @@
+# The program with the original on the card. test/next.lua looks at it.
+put $RR_NEX /rr/RoadRunner.nex
+put $RR_DIR/original/ROADRUNN.TAP /rr/ROADRUNN.TAP
+autostart CD "/rr"
+autostart .nexload RoadRunner.nex
+no-network
+mame -nothrottle
+seconds 40
+timeout 800

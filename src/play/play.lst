@@ -1,0 +1,4 @@
+play.c
+view.c
+pages.c
+../rules/rules.c

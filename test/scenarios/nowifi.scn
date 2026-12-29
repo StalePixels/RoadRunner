@@ -1,0 +1,8 @@
+# The NEX alone on the card, on a Next with no WiFi module.
+put $RR_NEX /rr/RoadRunner.nex
+autostart CD "/rr"
+autostart .nexload RoadRunner.nex
+no-network
+mame -nothrottle -rs232_esp ""
+seconds 30
+timeout 100

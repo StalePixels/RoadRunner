@@ -1,0 +1,21 @@
+{
+ "regions": [
+  {"name": "game", "page": 48, "first": "0x5B00",
+   "pieces": [{"file": 1, "offset": 7709, "length": 38824}]},
+  {"name": "tunes", "page": 55, "first": "0xC000",
+   "pieces": [{"file": 1, "offset": 46537, "length": 3774}]}
+ ],
+ "groups": [
+  {"name": "game", "region": "game", "page": 53, "pages": 2, "pictures": ["panel"]},
+  {"name": "tunes", "region": "tunes", "page": 56, "pages": 0, "pictures": []}
+ ],
+ "sets": [
+  {"name": "play", "first": 0, "count": 256}
+ ],
+ "pictures": [
+  {"id": "panel/middle", "region": "game", "address": "0xC043", "kind": "bitmap", "width_bytes": 17, "height": 48, "sets": ["play"]},
+  {"id": "panel/runner", "region": "game", "address": "0xBD19", "kind": "bitmap", "width_bytes": 7, "height": 48, "sets": ["play"]},
+  {"id": "panel/coyote", "region": "game", "address": "0xBE93", "kind": "bitmap", "width_bytes": 8, "height": 48, "sets": ["play"]}
+ ],
+ "data": []
+}

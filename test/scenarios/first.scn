@@ -1,0 +1,8 @@
+# The NEX alone on the card, as a player has it. The program downloads the original.
+put $RR_NEX /rr/RoadRunner.nex
+autostart CD "/rr"
+autostart .nexload RoadRunner.nex
+seconds 60
+timeout 600
+live cdn.nextbestnetwork.com
+check /rr/ROADRUNN.TAP $RR_DIR/original/ROADRUNN.TAP
