@@ -1,6 +1,18 @@
 # Road Runner
 
-Road Runner for the ZX Spectrum Next, with 256-colour scenes, hardware sprites and a full frame rate. It is an enhancer: it plays your own copy of the ZX Spectrum game of 1991. The scenes, the enemies, the texts, the music and the effects come from that file, and without it the program stops at its start-up screen.
+Road Runner for the ZX Spectrum Next, with 256-colour scenes, hardware sprites and a full frame rate. It is an enhancer, made with [SPO/OGE](https://github.com/StalePixels/SPOOGE): it plays your own copy of the ZX Spectrum game of 1991. The scenes, the enemies, the texts, the music and the effects come from that file, and without it the program stops at its start-up screen.
+
+<img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen: the Road Runner's head in front of orange rings, over the name of the game"> <img src="docs/screenshots/room.png" width="256" height="192" alt="The desert with a sign for free bird seed: the Road Runner jumps beside a falling bomb, and the Coyote flies over him"> <img src="docs/screenshots/run.png" width="256" height="192" alt="The road at a bridge: the Road Runner jumps over a barrier, with the Coyote behind him">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Road Runner Enhancer](https://spun.nextbestnetwork.com/catalogue/c5lowg). On a Next with SPUN:
+
+```
+.spun get c5lowg
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/c5lowg/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/road_runner](https://www.stalepixels.com/dev/spooge/road_runner/).
 
 ## What you need
 
